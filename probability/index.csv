@@ -1,0 +1,46 @@
+﻿新题号,知识模块,题型,知识点,正确答案,原测验作答,是否原答错,对应截图序号,原截图文件名
+Q01,事件与概率,单选,事件运算（差事件）,B,B,否,1,Screenshot_20261224_163650_com.chaoxing.mobile.jpg
+Q02,事件与概率,单选,概率加法公式（三事件并）,C,C,否,2,Screenshot_20261224_163656_com.chaoxing.mobile.jpg
+Q03,事件与概率,单选,概率的基本性质（并事件的下界）,D,C,是,3,Screenshot_20261224_163700_com.chaoxing.mobile.jpg
+Q04,事件与概率,判断,样本空间与必然事件,A,A,否,4,Screenshot_20261224_163704_com.chaoxing.mobile.jpg
+Q05,事件与概率,判断,随机事件与样本空间,A,A,否,5,Screenshot_20261224_163708_com.chaoxing.mobile.jpg
+Q06,一维随机变量及分布,单选,离散型随机变量的概率分布（分布律）,B,B,否,6、7,Screenshot_20261224_163735_com.chaoxing.mobile.jpg; Screenshot_20261224_163739_com.chaoxing.mobile.jpg
+Q07,一维随机变量及分布,单选,分布函数（连续性、待定常数）,A,A,否,8,Screenshot_20261224_163743_com.chaoxing.mobile.jpg
+Q08,一维随机变量及分布,单选,泊松分布（归一化）,A,A,否,9,Screenshot_20261224_163746_com.chaoxing.mobile.jpg
+Q09,一维随机变量及分布,单选,泊松定理（泊松近似）,C,C,否,10,Screenshot_20261224_163750_com.chaoxing.mobile.jpg
+Q10,一维随机变量及分布,单选,二项分布,D,D,否,11,Screenshot_20261224_163801_com.chaoxing.mobile.jpg
+Q11,一维随机变量及分布,单选,二项分布（对立事件）,D,D,否,12,Screenshot_20261224_163806_com.chaoxing.mobile.jpg
+Q12,一维随机变量及分布,单选,分布函数,B,B,否,13,Screenshot_20261224_163809_com.chaoxing.mobile.jpg
+Q13,一维随机变量及分布,单选,分布函数的判定（线性组合）,A,A,否,14,Screenshot_20261224_163813_com.chaoxing.mobile.jpg
+Q14,一维随机变量及分布,判断,随机变量函数的概率密度,A,A,否,15,Screenshot_20261224_163834_com.chaoxing.mobile.jpg
+Q15,二维随机变量与独立性,判断,联合分布与边缘分布,A,A,否,16,Screenshot_20261224_163838_com.chaoxing.mobile.jpg
+Q16,二维随机变量与独立性,判断,边缘分布与联合分布,B,B,否,17,Screenshot_20261224_163844_com.chaoxing.mobile.jpg
+Q17,二维随机变量与独立性,判断,二维分布函数,A,A,否,18,Screenshot_20261224_163848_com.chaoxing.mobile.jpg
+Q18,二维随机变量与独立性,单选,均匀分布,A,A,否,19,Screenshot_20261224_163853_com.chaoxing.mobile.jpg
+Q19,二维随机变量与独立性,单选,正态分布,C,C,否,20,Screenshot_20261224_163856_com.chaoxing.mobile.jpg
+Q20,二维随机变量与独立性,单选,二维分布函数的性质,D,D,否,21,Screenshot_20261224_163900_com.chaoxing.mobile.jpg
+Q21,二维随机变量与独立性,单选,联合概率密度,A,A,否,22,Screenshot_20261224_163904_com.chaoxing.mobile.jpg
+Q22,二维随机变量与独立性,单选,离散型随机变量的独立性,A,A,否,23,Screenshot_20261224_163953_com.chaoxing.mobile.jpg
+Q23,二维随机变量与独立性,单选,连续型随机变量的独立性,B,B,否,24,Screenshot_20261224_163957_com.chaoxing.mobile.jpg
+Q24,二维随机变量与独立性,单选,联合概率密度,A,A,否,25,Screenshot_20261224_164001_com.chaoxing.mobile.jpg
+Q25,函数分布与分布性质,单选,最大值分布,A,A,否,26、28,Screenshot_20261224_164005_com.chaoxing.mobile.jpg; Screenshot_20261224_164013_com.chaoxing.mobile.jpg
+Q26,函数分布与分布性质,单选,最小值分布,B,B,否,27,Screenshot_20261224_164009_com.chaoxing.mobile.jpg
+Q27,函数分布与分布性质,单选,泊松分布的可加性,C,C,否,29,Screenshot_20261224_164018_com.chaoxing.mobile.jpg
+Q28,函数分布与分布性质,判断,独立性概念,B,B,否,30,Screenshot_20261224_164022_com.chaoxing.mobile.jpg
+Q29,函数分布与分布性质,判断,泊松分布的可加性,B,B,否,31,Screenshot_20261224_164028_com.chaoxing.mobile.jpg
+Q30,函数分布与分布性质,判断,正态分布的可加性,B,B,否,32,Screenshot_20261224_164032_com.chaoxing.mobile.jpg
+Q31,数字特征,判断,方差性质,B,B,否,33,Screenshot_20261224_164049_com.chaoxing.mobile.jpg
+Q32,数字特征,单选,二项分布,A,A,否,34,Screenshot_20261224_164053_com.chaoxing.mobile.jpg
+Q33,数字特征,单选,正态分布、期望方差,A,A,否,35,Screenshot_20261224_164057_com.chaoxing.mobile.jpg
+Q34,数字特征,单选,常见分布的期望与方差,B,B,否,36,Screenshot_20261224_164101_com.chaoxing.mobile.jpg
+Q35,数字特征,单选,方差性质,D,D,否,37,Screenshot_20261224_164105_com.chaoxing.mobile.jpg
+Q36,抽样分布,单选,F分布,B,B,否,38、39,Screenshot_20261224_164135_com.chaoxing.mobile.jpg; Screenshot_20261224_164139_com.chaoxing.mobile.jpg
+Q37,抽样分布,单选,抽样分布（χ²分布）,B,B,否,40,Screenshot_20261224_164149_com.chaoxing.mobile.jpg
+Q38,抽样分布,单选,χ²分布（正态变量平方）,C,C,否,41,Screenshot_20261224_164152_com.chaoxing.mobile.jpg
+Q39,抽样分布,单选,统计量（是否含未知参数）,C,C,否,42,Screenshot_20261224_164156_com.chaoxing.mobile.jpg
+Q40,抽样分布,单选,t分布（正态总体抽样分布）,D,D,否,43,Screenshot_20261224_164200_com.chaoxing.mobile.jpg
+Q41,参数估计,单选,无偏估计,A,A,否,44,Screenshot_20261224_164219_com.chaoxing.mobile.jpg
+Q42,参数估计,单选,极大似然估计（正态分布方差）,B,B,否,45,Screenshot_20261224_164223_com.chaoxing.mobile.jpg
+Q43,参数估计,单选,极大似然估计（连续型总体）,A,A,否,46,Screenshot_20261224_164227_com.chaoxing.mobile.jpg
+Q44,参数估计,单选,矩估计（泊松分布参数）,A,A,否,47,Screenshot_20261224_164231_com.chaoxing.mobile.jpg
+Q45,参数估计,判断,无偏估计的有效性,A,A,否,48,Screenshot_20261224_164234_com.chaoxing.mobile.jpg
