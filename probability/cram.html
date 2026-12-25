@@ -1,0 +1,167 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>概率论与数理统计 · 考前考点速成</title><style>
+:root{--ink:#172a3b;--navy:#0f2438;--teal:#087d73;--gold:#d88f20;--paper:#f5f1e8;--card:#fffdf8;--line:#d9dfe0;--red:#aa463e}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:65px}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.85 -apple-system,BlinkMacSystemFont,"Microsoft YaHei","PingFang SC",sans-serif}
+.wrap{max-width:980px;margin:auto;padding:0 18px 38px}.hero{margin:17px 0 0;border-radius:22px;padding:31px 31px 27px;background:radial-gradient(circle at 94% 8%,rgba(54,203,180,.32),transparent 35%),linear-gradient(135deg,#0f2236,#184257 62%,#104744);color:#fff;box-shadow:0 16px 42px rgba(17,35,52,.2)}
+.tag{font-size:11px;letter-spacing:.13em;color:#7ce3d2;font-weight:700}.hero h1{font-size:35px;line-height:1.32;margin:8px 0 9px;letter-spacing:.03em}.hero h1 span{color:#ffd27c}.hero p{margin:0;color:#cfdfe8;font-size:14px;max-width:750px}.stats{display:flex;flex-wrap:wrap;gap:7px;margin-top:14px}.stats span{border:1px solid rgba(255,255,255,.15);background:rgba(255,255,255,.08);border-radius:99px;padding:3px 12px;font-size:11.5px;color:#dbeaf0}.stats b{color:#ffd27c;margin-right:3px}
+.quick{position:sticky;top:0;z-index:10;display:flex;gap:5px;overflow-x:auto;white-space:nowrap;padding:10px 4px;margin:0 -4px 15px;background:rgba(245,241,232,.95);backdrop-filter:blur(8px);scrollbar-width:none}.quick::-webkit-scrollbar{display:none}.quick a{text-decoration:none;color:#31556a;background:#fffdf8;border:1px solid #d5dee0;border-radius:99px;padding:4px 11px;font-size:12px;font-weight:700}.quick a.hot{background:#d98c1e;color:#fff;border-color:#d98c1e}.quick a:hover{border-color:#168d80;color:#087a70}.quick a.hot:hover{color:#fff}
+section{margin:0 0 21px}h2{font-size:25px;line-height:1.4;color:#112b40;margin:0 0 12px;letter-spacing:.02em}h3{font-size:19px;color:#123e52;margin:22px 0 8px;line-height:1.5}p{margin:8px 0}ul,ol{padding-left:23px;margin:8px 0}li{margin:4px 0}
+#map,.chapter-head~*{max-width:none}.source,.goal,.zero,.rule,.tip,.checklist,.example,.plan,.warn,.final,.two>div{border-radius:13px;padding:13px 16px;margin:11px 0;font-size:14.5px}.source{background:#eff5f7;border-left:5px solid #3a7b99;color:#25465a}.goal{background:#fff3d8;border:1px solid #eed9a7;border-left:5px solid #d88f20;color:#614619;font-size:13.5px}.zero{background:#e5f4f0;border-left:5px solid #0c9485;color:#194e4b}.rule{background:#122f40;color:#ecf7f6;font-size:15px}.rule b{color:#ffd27c}.rule.bigtext{font-size:19px;text-align:center;padding:18px}.rule.bigtext span{color:#ffe09a;font-family:"Cambria Math","Cambria","Microsoft YaHei",serif}.tip{background:#edf7f3;border:1px solid #b9ddd3;color:#174f4b}.checklist{background:#fffaf0;border:1px solid #ead9af;color:#604719;font-size:14px}.example{background:#fffdf8;border:1px solid #d8dfe0;border-left:4px solid #188d80;color:#2c4153;font-size:14px}.example b:first-child{color:#0b7168}.plan{background:#fffdf8;border:1px solid #d4dfe0;box-shadow:0 5px 18px rgba(20,40,60,.04)}.plan h3{margin:0 0 7px}.plan p{margin:8px 0;font-size:14px}.warn{background:#fff0d3;border-left:5px solid #d88f20;color:#654714}.final{background:#102b3b;color:#e2f0f2;font-size:14px;line-height:1.9}.final b{color:#ffd27a}.final span{display:block;font-size:11.5px;color:#9bb7c4;margin-top:7px}
+.weights,.formula-table{width:100%;border-collapse:collapse;background:#fffdf8;font-size:13.5px;line-height:1.7;margin:11px 0;border-radius:12px;overflow:hidden}.weights th,.weights td,.formula-table th,.formula-table td{border:1px solid #d8dedf;padding:8px 10px;vertical-align:top;text-align:left}.weights th,.formula-table th{background:#15485b;color:#f1fbfa;font-weight:700}.weights td:first-child{white-space:nowrap}.weights .score{color:#b96e13;font-weight:800;white-space:nowrap}.weights tr:nth-child(even) td,.formula-table tr:nth-child(even) td{background:#f8f8f1}.formula-table th{background:#e5f3ef;color:#115b54}.formula-table td:first-child{color:#184b55;font-weight:700}.formula-table.six td,.formula-table.six th{text-align:center;padding:6px 7px}
+.chapter-head{display:flex;align-items:center;flex-wrap:wrap;gap:9px;margin:27px 0 11px;padding-bottom:7px;border-bottom:2px solid #d99a39}.chapter-head h2{margin:0}.chapter-head em{font-style:normal;background:#f4c36a;color:#573806;border-radius:99px;padding:1px 10px;font-size:12px;font-weight:800}.chapter-head span{font:700 10px Consolas,monospace;background:#0e8175;color:#fff;border-radius:5px;padding:2px 6px;letter-spacing:.08em}
+#ch7{background:#fffdf8;border:1px solid #cfdadd;border-radius:20px;padding:20px 23px 23px;box-shadow:0 10px 34px rgba(20,38,50,.08)}#ch7 .chapter-head{margin-top:1px}.star{position:relative}
+.formula{background:#eef5f5;border-left:4px solid #48aa9c;border-radius:9px;padding:10px 13px;margin:9px 0;font:15px/1.95 "Cambria Math","Cambria","Microsoft YaHei",serif;color:#183b4b;overflow-x:auto}.rule .formula{background:transparent}.bigtext{}
+.steps{background:#fff5de;border-radius:10px;padding:9px 13px;font-size:14px;line-height:2}.steps span{display:inline-block;background:#d58b1c;color:#fff;border-radius:50%;width:20px;height:20px;text-align:center;line-height:20px;font:700 11px Consolas,monospace;margin-right:3px}.steps span+span{margin-left:11px}
+details{background:#fffdf8;border:1px solid #d8e0df;border-radius:12px;margin:10px 0;padding:0 14px}summary{cursor:pointer;font-weight:700;padding:10px 0;color:#0c655e;font-size:14.5px}details p,details li{font-size:14px;color:#304657}details p{padding-bottom:2px}details[open]{box-shadow:0 3px 12px rgba(20,40,50,.04)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:11px}.two>div{margin:0}.f{font-family:"Cambria Math","Cambria","Microsoft YaHei",serif;color:#0d625c;font-weight:600}
+.footer{text-align:center;font-size:11px;color:#70818a;margin-top:17px;line-height:1.8}
+@media(max-width:680px){.wrap{padding:0 11px 25px}.hero{padding:23px 19px 21px;border-radius:18px}.hero h1{font-size:27px}.hero p{font-size:12.5px}.stats span{font-size:10px}.two{grid-template-columns:1fr}.formula-table{display:block;overflow-x:auto;white-space:normal;-webkit-overflow-scrolling:touch}.weights th:nth-child(3),.weights td:nth-child(3){display:none}.weights td:first-child{white-space:normal}.weights td,.weights th,.formula-table td,.formula-table th{padding:6px;font-size:12px}#ch7{padding:16px 12px;border-radius:16px}h2{font-size:21px}h3{font-size:17px}.rule.bigtext{font-size:16px}.source,.goal,.zero,.rule,.tip,.checklist,.example,.plan,.warn,.final,.two>div{padding:11px 12px;font-size:13px}.formula{font-size:13.5px;line-height:1.9}}
+@media print{@page{size:A4;margin:13mm 12mm 12mm}body{background:#fff;font-size:9.6pt;line-height:1.65;-webkit-print-color-adjust:exact;print-color-adjust:exact}.wrap{max-width:none;padding:0}.hero{padding:8mm 9mm;border-radius:4mm;box-shadow:none;break-inside:avoid}.hero h1{font-size:25pt}.hero p{font-size:9pt}.quick{display:none}section{margin-bottom:5mm}h2{font-size:17pt;break-after:avoid}h3{font-size:12.5pt;margin:4mm 0 1.5mm;break-after:avoid}.source,.goal,.zero,.rule,.tip,.checklist,.example,.plan,.warn,.final,.two>div{font-size:9pt;padding:2.6mm 3.5mm;margin:2mm 0;break-inside:avoid}.rule{font-size:9.5pt}.rule.bigtext{font-size:13pt}.two{grid-template-columns:1fr 1fr;gap:2.5mm}.weights,.formula-table{font-size:8.6pt;margin:2mm 0}.weights th,.weights td,.formula-table th,.formula-table td{padding:1.4mm 1.8mm}.formula-table.six td,.formula-table.six th{padding:1mm 1.5mm}details{font-size:9pt;padding:0 3mm;margin:2mm 0;break-inside:avoid}summary{font-size:9.5pt;padding:1.5mm 0}details p,details li{font-size:9pt}.formula{font-size:9.6pt;padding:1.8mm 2.7mm;margin:1.5mm 0;break-inside:avoid}.steps{font-size:9pt;padding:1.5mm 2.5mm}.chapter-head{margin:4mm 0 2mm;break-after:avoid}.chapter-head h2{font-size:15pt}#ch7{padding:4mm 4.5mm;border-radius:3mm;box-shadow:none}#ch7 .chapter-head{margin-top:4mm}.footer{font-size:7.5pt;margin-top:3mm}}
+</style></head><body><div class="wrap">
+<header class="hero">
+<div class="tag">按 12 月 25 日课堂拍照整理 · 北京理工大学出版社 · 曹金亮等主编</div>
+<h1>概率论与数理统计<br><span>考前考点速成</span></h1>
+<p>先看老师怎么考，再决定今晚学什么。第7章没学也先别慌：它占约20分，但矩估计、极大似然、置信区间都是固定套路。</p>
+<div class="stats"><span><b>100</b> 分制</span><span><b>60</b> 计算题</span><span><b>40</b> 判断+选择+填空</span><span><b>≈20</b> 第7章</span></div>
+</header>
+<div class="quick"><a href="#map">分值与路线</a><a href="#ch1">第1章</a><a href="#ch2">第2章</a><a href="#ch3">第3章</a><a href="#ch4">第4章</a><a href="#ch5">第5章</a><a href="#ch6">第6章</a><a class="hot" href="#ch7">★第7章速成</a><a href="#exam">答题策略</a></div>
+
+<section id="map"><h2>一、先看分值：今晚的时间怎么分</h2>
+<div class="source"><b>老师幻灯片原话（题型）：</b>判断题约10分；选择题约15分；填空题约15分；计算题约60分。考试时间：大概第15周周末，以教务处通知为准。</div>
+<table class="weights"><thead><tr><th>章节</th><th>老师标的分值</th><th>你的状态</th><th>策略</th></tr></thead><tbody>
+<tr><td><b>第7章 参数估计</b></td><td class="score">约20分</td><td>还没学</td><td><b>最高优先。</b>题型最固定，今晚必须从零拿下来；至少先会矩估计、MLE、三个置信区间。</td></tr>
+<tr><td><b>第1章 事件与概率</b></td><td class="score">约15分</td><td>学过一点</td><td>补齐事件运算、加法等性质、古典概型、条件概率、全概率、Bayes、独立性判断。</td></tr>
+<tr><td><b>第3章 二维随机变量</b></td><td class="score">约20分</td><td>学过一点</td><td>权重最大之一：联合/边缘、独立性、最大值最小值分布，都是固定计算。</td></tr>
+<tr><td><b>第4章 数字特征</b></td><td class="score">约15分</td><td>学过一点</td><td>背熟常见分布期望方差表，练 E、D、Cov、不相关等价条件。</td></tr>
+<tr><td><b>第2章 一维随机变量</b></td><td class="score">约18分？</td><td>学过一点</td><td>幻灯片这张没有拍到分值行；其余已知合计82分，按总分100推算约18分，属推断。重点看分布函数、密度、常见分布查概率。</td></tr>
+<tr><td><b>第6章 抽样分布</b></td><td class="score">约9分</td><td>学过一点</td><td>统计量概念、χ²/t/F定义、样本均值分布；公式短，容易拿。</td></tr>
+<tr><td><b>第5章 切比雪夫不等式</b></td><td class="score">约3分</td><td>学过一点</td><td>只背一条不等式，做1道代数字的题，10分钟内完成，不恋战。</td></tr>
+</tbody></table>
+<div class="plan"><h3>今晚 → 明早：保命顺序</h3>
+<p><b>今晚第一块（约2–2.5小时）｜第7章20分：</b>7.1矩估计 → 7.2极大似然 → 7.3无偏/有效 → 7.4三个置信区间。先亲手做模板7-1、7-2、7-3、7-7，再做7-9、7-10、7-11；其余模板当查漏。</p>
+<p><b>今晚第二块（约45–60分钟）｜第1章15分：</b>只练六件事：事件表示、加法/差/对立、古典概型、条件概率乘法、全概率/Bayes、互不相容与独立。</p>
+<p><b>明早第一块｜第3章20分 + 第4章15分：</b>联合分布律表格、联合密度求边缘与判断独立、最大最小分布；常见分布E、D表+Cov与方差性质。</p>
+<p><b>明早第二块｜第6章9分 + 第5章3分 + 第2章查漏：</b>抽样分布三个公式、样本均值分布；一条切比雪夫；第2章的分布函数求导、常见分布概率快速过一遍。</p>
+<p class="warn"><b>不要平均用力：</b>第7章虽然新，但20分且题型最模板化，投入产出比最高。<b>计算题60分</b>不是靠刷选择判断能替代的，每个模板必须自己写步骤、算数字。</p></div>
+</section>
+
+<section id="ch7" class="star"><div class="chapter-head"><span>ZERO BASE</span><h2>第7章　参数估计 · 从零速成</h2><em>约20分</em></div>
+<div class="goal"><b>老师考什么：</b>会求矩估计（例7.1.4、习题7.1:3）；会求极大（最大）似然估计（例7.2.3、例7.2.6、习题7.7:1,4）；掌握估计量的无偏性（例7.3.1）和有效性（例7.3.2）；会计算总体均值和方差（标准差）的置信区间（例7.4.1、例7.4.4、例7.4.6）。</div>
+<div class="zero"><b>零基础翻译：</b>总体分布里常常有未知参数 θ（比如 p、λ、μ、σ²）。<b>估计</b>就是拿一堆样本 X₁,…,Xₙ 算出一个数来猜它。<b>估计量</b>是公式/随机变量；代入具体样本值得到的具体数字叫<b>估计值</b>。常用两个抓手：样本均值 X̄=(1/n)ΣXᵢ，样本方差 S²=[1/(n−1)]Σ(Xᵢ−X̄)²。</div>
+
+<h3>7.1　矩估计：把“总体均值”换成“样本均值”</h3>
+<div class="rule"><b>一句话：</b>总体的一阶矩就是 E(X)，二阶矩是 E(X²)；矩估计法令<b>总体矩 = 样本矩</b>，解出参数。一个参数通常只用一阶矩：<b>E(X)=X̄</b>。</div>
+<div class="steps"><span>①</span>算出总体的 E(X)（含未知参数 θ）。<span>②</span>令 E(X)=X̄=(X₁+…+Xₙ)/n。<span>③</span>把 θ 解出来，加“帽子”：θ̂。</div>
+<details open><summary>模板题7-1　常见总体的矩估计（必须非常熟）</summary>
+<table class="formula-table"><tr><th>总体</th><th>E(X)</th><th>令 E(X)=X̄，解出</th></tr>
+<tr><td>0-1分布 / Bernoulli(p)</td><td>p</td><td><b>p̂ = X̄ = 成功次数/n</b></td></tr>
+<tr><td>泊松 P(λ)</td><td>λ</td><td><b>λ̂ = X̄</b></td></tr>
+<tr><td>指数 Exp(λ)，密度 λe<sup>−λx</sup></td><td>1/λ</td><td>1/λ=X̄ ⇒ <b>λ̂=1/X̄</b></td></tr>
+<tr><td>均匀 U(0,θ)</td><td>θ/2</td><td>θ/2=X̄ ⇒ <b>θ̂=2X̄</b></td></tr>
+<tr><td>正态 N(μ,σ²) 两个参数</td><td>E(X)=μ；E(X²)=σ²+μ²</td><td>μ̂=X̄；方差见下：<b>σ̂²<sub>矩</sub>=(1/n)Σ(Xᵢ−X̄)²</b></td></tr></table>
+<p><b>正态两个参数怎么来的：</b>μ̂=X̄；再用二阶中心矩的矩估计：总体 D(X)=E[(X−μ)²]=σ²，用样本二阶中心矩 M₂=(1/n)Σ(Xᵢ−X̄)² 代替，故 σ̂²=M₂。注意矩估计方差除以 n，不是 n−1。</p>
+<p><b>例：</b>测得某个指数型元件寿命的样本均值 X̄=250（n任意），则失效率 λ 的矩估计 λ̂=1/250=0.004。</p>
+</details>
+
+<h3>7.2　极大似然估计 MLE：找“最像会产生这组样本”的参数</h3>
+<div class="rule"><b>固定五步：</b>①写每个样本的概率/密度；②全部相乘得似然函数 L(θ)；③取对数 lnL（把乘法变加法）；④对 θ 求导、令导数为0；⑤解出 θ̂，必要时验最大值（端点/单调情况单独看）。<br><b>离散型用概率 P(X=xᵢ)；连续型用密度 f(xᵢ)。</b>常数因子与 θ 无关可以丢，但含 θ 的因子不能丢。</div>
+<details open><summary>模板题7-2　二项/0-1分布的 MLE</summary><p>设 X₁,…,Xₙ 是成功次数（每次Bernoulli(p)），总成功数 k=ΣXᵢ。</p><p>L(p)=∏p<sup>xᵢ</sup>(1−p)<sup>1−xᵢ</sup>=p<sup>k</sup>(1−p)<sup>n−k</sup>；lnL=k ln p+(n−k)ln(1−p)。</p><p>求导：k/p−(n−k)/(1−p)=0 ⇒ k(1−p)=(n−k)p ⇒ <b>p̂=k/n=X̄</b>。这就是“样本中成功的比例”。</p></details>
+<details open><summary>模板题7-3　指数分布 Exp(λ) 的 MLE</summary><p>f(x;λ)=λe<sup>−λx</sup>（x&gt;0）。L(λ)=∏λe<sup>−λxᵢ</sup>=λ<sup>n</sup>e<sup>−λΣxᵢ</sup>；ℓ(λ)=n lnλ−λΣxᵢ。</p><p>ℓ′(λ)=n/λ−Σxᵢ=0 ⇒ <b>λ̂=n/Σxᵢ=1/X̄</b>。（ℓ″=−n/λ²&lt;0，确为最大。）</p></details>
+<details open><summary>模板题7-4　正态总体 N(μ,σ²) 的 MLE（结果必须背）</summary><p>均值：<b>μ̂=X̄</b>；方差：<b>σ̂²<sub>ML</sub>=(1/n)Σ(Xᵢ−X̄)²</b>。</p><p>注意：若μ已知，σ²的MLE是(1/n)Σ(Xᵢ−μ)²；若μ、σ²都未知，才是减X̄、除以n。它是有偏估计；除以n−1的 S² 才是无偏估计。</p></details>
+<details open><summary>模板题7-5　均匀分布 U(0,θ) 的 MLE：不能直接求导令0</summary><p>密度 f(x)=1/θ（0≤x≤θ）。若样本全在[0,θ]，L(θ)=θ<sup>−n</sup>（0≤θ且每个xᵢ≤θ）。</p><p>θ必须满足 θ≥max{xᵢ}；而 L=1/θ<sup>n</sup> 随θ增大而减小，所以在允许范围里θ越小L越大。取允许的最小值：<b>θ̂=max(X₁,…,Xₙ)</b>。这是边界最大值。</p></details>
+<details open><summary>模板题7-6　密度 f(x;θ)=θx<sup>θ−1</sup>（0&lt;x&lt;1）的 MLE（题库Q43同类）</summary><p>L(θ)=∏θxᵢ<sup>θ−1</sup>=θ<sup>n</sup>(∏xᵢ)<sup>θ−1</sup>；ℓ=n lnθ+(θ−1)Σlnxᵢ。</p><p>ℓ′(θ)=n/θ+Σlnxᵢ=0 ⇒ <b>θ̂=−n/ΣlnXᵢ</b>。因0&lt;Xᵢ&lt;1，lnXᵢ&lt;0，所以θ̂&gt;0。</p></details>
+<div class="tip"><b>MLE小结（背这张）：</b>Bernoulli/Poisson→X̄；指数→1/X̄；正态 μ→X̄，σ²→(1/n)Σ(Xᵢ−X̄)²；U(0,θ)→max Xᵢ；f=θx<sup>θ−1</sup>→−n/ΣlnXᵢ。<b>不变性：</b>若θ̂是θ的MLE，则g(θ)的MLE是g(θ̂)，例如λ的MLE为λ̂则1/λ的MLE为1/λ̂。</div>
+
+<h3>7.3　无偏性与有效性：只考两种判断</h3>
+<div class="two"><div><b>① 无偏估计：</b>E(θ̂)=θ，平均来说不偏不倚。<br>✔ E(X̄)=μ，所以 X̄ 是 μ 的无偏估计；<br>✔ E(S²)=σ²，所以 S² 是 σ² 的无偏估计；<br>✘ (1/n)Σ(Xᵢ−X̄)² 期望=(n−1)σ²/n≠σ²，有偏。<br>判断组合估计：E(aX₁+bX₂)=(a+b)μ；要无偏须系数和=1。</div><div><b>② 有效性：</b>只对无偏估计比较方差，方差越小越有效。<br>D(θ̂₁)&lt;D(θ̂₂) ⇒ θ̂₁比θ̂₂更有效。<br>例：X̄与单个X₁都无偏于μ，但 D(X̄)=σ²/n，D(X₁)=σ²；n&gt;1时 X̄更有效。</div></div>
+<details open><summary>模板题7-7　无偏性代数题（对应题库Q41同类）</summary><p>设 X₁,X₂ 独立同分布，E(X)=μ。若 2X₁−CX₂ 是μ的无偏估计：E(2X₁−CX₂)=2μ−Cμ=(2−C)μ。要恒等于μ ⇒ 2−C=1 ⇒ <b>C=1</b>。</p></details>
+<details open><summary>模板题7-8　有效性比较</summary><p>设 X₁,…,Xₙ 独立同分布，E(X)=μ，D(X)=σ²。比较 θ̂₁=X̄ 与 θ̂₂=X₁：两者都无偏；D(θ̂₁)=σ²/n，D(θ̂₂)=σ²。当n&gt;1时 σ²/n&lt;σ²，所以 <b>X̄比X₁更有效</b>。</p></details>
+
+<h3>7.4　置信区间：正态总体，三套公式 + 会查分位数</h3>
+<div class="zero"><b>先懂三句话：</b>①置信水平1−α，常用95%对应α=0.05、99%对应0.01、90%对应0.10；②置信区间是“估计±误差限”：点估计 ± 分位数×标准误；③α/2是两侧各留一半，例如95%查z<sub>0.025</sub>。下面分位数记号 χ²<sub>p</sub>(k)、t<sub>p</sub>(k) 指上侧p分位数；查表时先确认书的记号，数值给定时以其表为准。</div>
+<table class="formula-table big"><tr><th>求谁</th><th>条件</th><th>枢轴量（分布）</th><th>置信区间</th></tr>
+<tr><td><b>μ</b></td><td>正态总体，<b>σ已知</b></td><td>U=(X̄−μ)/(σ/√n)~N(0,1)</td><td><b>[ X̄ ± z<sub>α/2</sub>·σ/√n ]</b></td></tr>
+<tr><td><b>μ</b></td><td>正态总体，<b>σ未知</b></td><td>T=(X̄−μ)/(S/√n)~t(n−1)</td><td><b>[ X̄ ± t<sub>α/2</sub>(n−1)·S/√n ]</b></td></tr>
+<tr><td><b>σ²</b></td><td>正态总体，μ未知</td><td>χ²=(n−1)S²/σ²~χ²(n−1)</td><td><b>[ (n−1)S²/χ²<sub>α/2</sub>(n−1)，(n−1)S²/χ²<sub>1−α/2</sub>(n−1) ]</b></td></tr>
+</table>
+<div class="tip"><b>σ²区间方向别搞反：</b>分母大的分位数给下界，分母小的给上界（因为χ²是右偏的，χ²<sub>α/2</sub>较大）。求标准差σ的区间：对σ²区间两端开平方。<b>S</b>是样本标准差（除以n−1）；<b>σ已知用z，σ未知用t(n−1)</b>，别混。</div>
+<details open><summary>模板题7-9　σ已知，求μ的95%置信区间</summary><p>某正态总体σ=2.0已知，抽n=16，测得 X̄=10.3。α=0.05，z<sub>0.025</sub>=1.96。</p><p>标准误 σ/√n=2/4=0.5；误差限=1.96×0.5=0.98；<b>μ的95%置信区间=[10.3−0.98, 10.3+0.98]=[9.32, 11.28]</b>。</p></details>
+<details open><summary>模板题7-10　σ未知，求μ的95%置信区间</summary><p>正态总体，n=16，X̄=10.3，样本标准差S=2.0，σ未知。自由度n−1=15；查表t<sub>0.025</sub>(15)=2.131。</p><p>标准误S/√n=2/4=0.5；误差限=2.131×0.5=1.0655；<b>区间=[10.3−1.0655, 10.3+1.0655]=[9.2345,11.3655]≈[9.23,11.37]</b>。</p><p>与上题比较：S和σ同为2、样本量一样，但用t使区间更宽，因为σ未知要多付一点代价。</p></details>
+<details open><summary>模板题7-11　正态总体方差的95%置信区间</summary><p>n=16，样本方差S²=4，求σ²与σ的95%置信区间。df=15，查表 χ²<sub>0.025</sub>(15)=27.488，χ²<sub>0.975</sub>(15)=6.262。</p><p>(n−1)S²=15×4=60。</p><p><b>σ²置信区间=[60/27.488, 60/6.262]≈[2.183, 9.582]。</b></p><p><b>σ置信区间=[√2.183, √9.582]≈[1.477, 3.096]。</b></p></details>
+<div class="checklist"><b>第7章答计算题的最小得分步骤：</b><br>矩估：写E(X)→令E(X)=X̄→解出θ̂。<br>MLE：写L(θ)→取ln→求导令0→解θ̂（边界题说明单调取max/min）。<br>无偏：算E(估计量)→看是否等于参数；有效：都无偏后比方差。<br>区间：写清分布和分位数→套“点估计±误差”或χ²分母→代数字算端点→方差开方给σ。</div>
+</section>
+
+<section id="ch1"><div class="chapter-head"><h2>第1章　事件与概率</h2><em>约15分</em></div>
+<div class="goal">会用事件运算（并、交、差、对立）表示事件，理解互不相容；会用概率性质算概率；掌握古典概型；掌握条件概率、乘法、全概率、Bayes；掌握独立及互不相容与独立的关系。</div>
+<h3>1.1 六个事件运算</h3><ul>
+<li>A∪B：至少一个发生；AB或A∩B：同时发生；A−B=A−AB=A∩B̄：A发生B不发生；Ā：A不发生；AB=∅称互不相容/互斥。</li>
+<li>De Morgan：<span class="f">A∪B的补=Ā∩B̄</span>，<span class="f">A∩B的补=Ā∪B̄</span>；“至少一个”常取对立为“一个都没有”。</li></ul>
+<h3>1.2 概率性质（P(A)=1/2、互不相容等选择判断常考）</h3>
+<div class="formula"><b>P(Ā)=1−P(A)</b>；P(∅)=0；A⊂B⇒P(A)≤P(B)；<b>P(A−B)=P(A)−P(AB)</b>；<b>P(A∪B)=P(A)+P(B)−P(AB)</b>；互不相容⇒P(AB)=0⇒P(A∪B)=P(A)+P(B)。三事件：P(A∪B∪C)=ΣP−ΣP(pair)+P(ABC)。</div>
+<p><b>互不相容 vs 独立：</b>互不相容是AB=∅；“独立”是P(AB)=P(A)P(B)。若P(A)&gt;0,P(B)&gt;0，互斥则P(AB)=0≠P(A)P(B)，所以互斥不独立；独立且概率都正的事件一定会相交。</p>
+<h3>1.3 古典概型与条件概率</h3>
+<div class="formula">古典：P(A)=A包含的基本事件数/总基本事件数（有限、等可能）。条件概率：<b>P(A|B)=P(AB)/P(B)</b>，P(B)&gt;0。乘法：<b>P(AB)=P(B)P(A|B)=P(A)P(B|A)</b>。</div>
+<h3>1.4 全概率与 Bayes（计算题高发）</h3>
+<div class="formula"><b>全概率：</b>若B₁,…,Bₙ为完备事件组（两两互斥、并为Ω、概率正），则 P(A)=Σ<sub>i=1</sub><sup>n</sup>P(Bᵢ)P(A|Bᵢ)。<br><b>Bayes：</b>P(B<sub>k</sub>|A)=P(B<sub>k</sub>A)/P(A)=[P(B<sub>k</sub>)P(A|B<sub>k</sub>)] / [Σ<sub>i</sub>P(B<sub>i</sub>)P(A|B<sub>i</sub>)]。</div>
+<div class="example"><b>例1（Bayes标准套路）：</b>两台机器生产零件，甲产量占60%、次品率2%，乙产量占40%、次品率5%。任取一件：<br>P(次品)=0.6×0.02+0.4×0.05=0.012+0.020=0.032；<br>若抽到次品，它来自甲的概率 P(甲|次品)=0.012/0.032=3/8=0.375。<br><b>先画树/列表，再把每条的“路径概率”相乘，分母把所有路径相加。</b></div>
+<div class="checklist"><b>本章判断高频：</b>①P(A−B)=P(A)−P(AB)；②P(A∪B)最小值=max{P(A),P(B)}（较大的事件包含较小的）；③P(A)≤1、P(A∪B)≤1可卡范围；④检验独立：P(AB)是否等于P(A)P(B)。</div>
+</section>
+
+<section id="ch2"><div class="chapter-head"><h2>第2章　一维随机变量及分布</h2><em>分值行未入镜 · 推测约18分</em></div>
+<div class="goal">会求分布律；理解分布函数定义性质；由分布律求分布函数；求分布函数中的未知参数；用分布函数求概率；理解概率密度定义性质；由分布函数求密度；由密度求事件概率；熟悉常见分布并计算概率。</div>
+<h3>2.1 分布律、分布函数、密度：三者怎么来回换</h3>
+<div class="formula"><b>分布律：</b>P(X=x<sub>k</sub>)=p<sub>k</sub>，p<sub>k</sub>≥0，Σp<sub>k</sub>=1。<br><b>分布函数：</b>F(x)=P(X≤x)=Σ<sub>x<sub>k</sub>≤x</sub>p<sub>k</sub>；性质：单调不减、右连续、F(−∞)=0，F(+∞)=1，0≤F≤1。<br><b>概率密度 f：</b>f(x)≥0，∫<sub>−∞</sub><sup>+∞</sup>f(x)dx=1；F(x)=∫<sub>−∞</sub><sup>x</sup>f(t)dt；在可导点 <b>f(x)=F′(x)</b>；P(a&lt;X≤b)=F(b)−F(a)=∫<sub>a</sub><sup>b</sup>f(x)dx。</div>
+<div class="tip"><b>求未知参数：</b>离散用“所有概率和=1”；密度用“整个面积=1”；分布函数用F(+∞)=1、右连续、F(−∞)=0。分段函数每段分别写，公共端点处连续条件要单独用。</div>
+<h3>2.2 常见离散/连续分布（也要背第4章表的期望方差）</h3>
+<table class="formula-table"><tr><th>分布</th><th>分布律/密度</th><th>常用结论</th></tr><tr><td>0-1 分布</td><td>P(X=1)=p，P(X=0)=1−p</td><td>E=p，D=p(1−p)</td></tr><tr><td>二项 B(n,p)</td><td>P(X=k)=C<sub>n</sub><sup>k</sup>p<sup>k</sup>(1−p)<sup>n−k</sup>，k=0…n</td><td>E=np，D=np(1−p)</td></tr><tr><td>泊松 P(λ)</td><td>P(X=k)=λ<sup>k</sup>e<sup>−λ</sup>/k!，k=0,1,…</td><td>E=λ，D=λ；X+Y独立仍泊松 λ₁+λ₂</td></tr><tr><td>均匀 U(a,b)</td><td>f=1/(b−a)，a&lt;x&lt;b</td><td>E=(a+b)/2，D=(b−a)²/12；区间长度比即概率</td></tr><tr><td>指数 Exp(λ)</td><td>f=λe<sup>−λx</sup>，x&gt;0</td><td>E=1/λ，D=1/λ²；P(X&gt;t)=e<sup>−λt</sup></td></tr><tr><td>正态 N(μ,σ²)</td><td>对称钟形，曲线上方总面积1</td><td>E=μ，D=σ²；Z=(X−μ)/σ~N(0,1)；查Φ表</td></tr></table>
+<div class="example"><b>正态查表：</b>X~N(μ,σ²) ⇒ F(x)=Φ((x−μ)/σ)。Φ(−z)=1−Φ(z)，P(a&lt;X≤b)=Φ((b−μ)/σ)−Φ((a−μ)/σ)。若Y=aX+b，则Y~N(aμ+b,a²σ²)。<br><b>二项/泊松：</b>“至少一个”常算1−P(0)；泊松近似n大p小用λ=np。</div>
+<div class="example"><b>由F求f：</b>F分段时逐段求导；F在分段点有跳跃就对应离散概率；若F在x=0处为1−e<sup>−λx</sup>（x&gt;0），则f=λe<sup>−λx</sup>（x&gt;0），是指数分布。</div>
+</section>
+
+<section id="ch3"><div class="chapter-head"><h2>第3章　二维随机变量</h2><em>约20分</em></div>
+<div class="goal">理解联合/边缘分布；会求联合分布律和边缘分布律；会求联合密度与边缘密度；会判断独立；掌握最大值、最小值分布。</div>
+<h3>3.1 离散型：一张联合分布表</h3>
+<div class="formula">联合 p<sub>ij</sub>=P(X=x<sub>i</sub>,Y=y<sub>j</sub>)；非负、全部和=1。<br><b>边缘：</b>X的边缘 p<sub>i·</sub>=Σ<sub>j</sub>p<sub>ij</sub>（把一行的Y合计掉/按表方向）；Y的边缘 p<sub>·j</sub>=Σ<sub>i</sub>p<sub>ij</sub>。<br><b>独立：</b>每个格都满足 p<sub>ij</sub>=p<sub>i·</sub>p<sub>·j</sub>；有一个格不等就不独立。</div>
+<h3>3.2 连续型：积分消掉另一个变量</h3>
+<div class="formula">联合密度 f(x,y)≥0，∫∫<sub>R²</sub>f dxdy=1；P((X,Y)∈D)=∬<sub>D</sub>f dxdy。<br><b>边缘：</b>f<sub>X</sub>(x)=∫<sub>−∞</sub><sup>+∞</sup>f(x,y)dy；f<sub>Y</sub>(y)=∫<sub>−∞</sub><sup>+∞</sup>f(x,y)dx。<br><b>独立：</b>f(x,y)=f<sub>X</sub>(x)f<sub>Y</sub>(y) 几乎处处成立；常见等价：联合非零区域是矩形且可拆成x的函数×y的函数。区域为三角形/圆等通常不独立。</div>
+<div class="example"><b>例3-1（均匀联合密度）：</b>若联合密度在 0&lt;x&lt;2、0&lt;y&lt;2 上为常数 C，区域面积=4，由 4C=1 得 C=1/4。若区域是 0&lt;y&lt;x&lt;1 的三角形，面积=1/2，同理常数密度 f=2；此时 f<sub>X</sub>(x)=∫<sub>0</sub><sup>x</sup>2dy=2x（0&lt;x&lt;1），f<sub>Y</sub>(y)=∫<sub>y</sub><sup>1</sup>2dx=2(1−y)。</div>
+<div class="example"><b>例3-2（可分离密度的独立）：</b>f(x,y)=e<sup>−x</sup>e<sup>−y</sup>（x&gt;0,y&gt;0）？先求f<sub>X</sub>=e<sup>−x</sup>，f<sub>Y</sub>=e<sup>−y</sup>，乘积恰等于联合密度 ⇒独立。f(x,y)=C e<sup>−x−y</sup>在单位方形则需归一化；归一化常数不改独立性。</div>
+<h3>3.3 最大值、最小值分布（必背）</h3>
+<div class="formula">设 X,Y 独立，分布函数为F<sub>X</sub>,F<sub>Y</sub>。<br><b>Z=max(X,Y)：</b>F<sub>max</sub>(z)=P(X≤z,Y≤z)=<b>F<sub>X</sub>(z)F<sub>Y</sub>(z)</b>。<br><b>W=min(X,Y)：</b>F<sub>min</sub>(w)=1−P(X&gt;w,Y&gt;w)=<b>1−[1−F<sub>X</sub>(w)][1−F<sub>Y</sub>(w)]</b>。<br>n个独立同分布：F<sub>max</sub>=F<sup>n</sup>，F<sub>min</sub>=1−(1−F)<sup>n</sup>；密度对z求导。</div>
+<div class="example"><b>例3-3：</b>X、Y独立同U(0,1)，F(z)=z（0&lt;z&lt;1）。Z=max：F<sub>max</sub>=z²，f=2z；最小值F<sub>min</sub>=1−(1−z)²=2z−z²，f=2−2z。</div>
+</section>
+
+<section id="ch4"><div class="chapter-head"><h2>第4章　数字特征</h2><em>约15分</em></div>
+<div class="goal">会算数学期望、方差，掌握线性性质；熟记P102表4.2常见分布E、D；能结合性质做相关计算；会算协方差；掌握“不相关”的等价结论，理解独立与不相关关系。</div>
+<h3>4.1 定义和万能公式</h3>
+<div class="formula"><b>期望：</b>离散 E(X)=Σx<sub>k</sub>p<sub>k</sub>；连续 E(X)=∫x f(x)dx。<br><b>方差：</b>D(X)=E[(X−EX)²]=<b>E(X²)−[E(X)]²</b>。<br><b>线性性质（永远成立，不要求独立）：</b>E(aX+bY+c)=aE(X)+bE(Y)+c；E(C)=C。<br><b>方差：</b>D(aX+b)=a²D(X)；D(C)=0；<b>D(X±Y)=D(X)+D(Y)±2Cov(X,Y)</b>，独立/不相关时Cov=0⇒D(X±Y)=DX+DY。<br><b>协方差：</b>Cov(X,Y)=E[(X−EX)(Y−EY)]=E(XY)−EX·EY；协方差双线性；相关系数ρ<sub>XY</sub>=Cov/(√DX√DY)。</div>
+<h3>4.2 常见分布期望方差表（老师说熟记P102表4.2）</h3>
+<table class="formula-table six"><tr><th>分布</th><th>分布参数/记号</th><th>E(X)</th><th>D(X)</th></tr><tr><td>0-1</td><td>B(1,p)</td><td>p</td><td>p(1−p)</td></tr><tr><td>二项</td><td>B(n,p)</td><td>np</td><td>np(1−p)</td></tr><tr><td>泊松</td><td>P(λ)</td><td>λ</td><td>λ</td></tr><tr><td>几何</td><td>G(p)，首次成功所需次数</td><td>1/p</td><td>(1−p)/p²</td></tr><tr><td>均匀</td><td>U(a,b)</td><td>(a+b)/2</td><td>(b−a)²/12</td></tr><tr><td>指数</td><td>E(λ)，密度λe<sup>−λx</sup></td><td>1/λ</td><td>1/λ²</td></tr><tr><td>正态</td><td>N(μ,σ²)</td><td>μ</td><td>σ²</td></tr><tr><td>χ²</td><td>χ²(n)</td><td>n</td><td>2n</td></tr></table>
+<div class="example"><b>例4-1（组合）：</b>X~N(10,0.6)，Y~N(1,2)，独立。则 D(2X−Y)=4D(X)+D(Y)=4×0.6+2=4.4；E(2X−Y)=20−1=19。若X,Y不独立，方差还要加−4Cov(X,Y)。</div>
+<div class="example"><b>例4-2（协方差）：</b>Cov(2X+1,−3Y+2)=2×(−3)Cov(X,Y)=−6Cov(X,Y)；加减常数不影响协方差。</div>
+<h3>4.3 独立、不相关、等价命题（选择/判断常考）</h3>
+<div class="formula"><b>不相关⇔Cov(X,Y)=0⇔ρ<sub>XY</sub>=0⇔E(XY)=EX·EY⇔D(X±Y)=DX+DY。</b><br>独立⇒不相关；不相关⇏独立（一般情形）。但对二维正态联合分布：<b>不相关⇔独立</b>。<br>独立⇒E(XY)=EX EY、Cov=0；Cov=0只说明无线性相关，不代表一般函数无关系。</div>
+</section>
+
+<section id="ch5"><div class="chapter-head"><h2>第5章　切比雪夫不等式</h2><em>约3分</em></div>
+<div class="goal">能根据切比雪夫不等式估算某事件的概率（例5.1.1）。</div>
+<div class="rule bigtext">对任意 ε&gt;0：<span>P(|X−E(X)|≥ε) ≤ D(X)/ε²</span><br>等价：<span>P(|X−E(X)|&lt;ε) ≥ 1−D(X)/ε²</span>。</div>
+<p><b>用法：</b>题目给E(X),D(X),ε，直接代。若给“误差不超过δ”即 |X−EX|≤δ，用小于ε形式（连续型端点无差）：下界 1−D(X)/δ²。若给区间(a,b)，先写成|x−中心|&lt;半径，并且ε必须是相对EX的距离。只用于给<b>下界/上界估计</b>，不是精确概率。</p>
+<details open><summary>例5-1　代公式</summary><p>设 E(X)=10，D(X)=4。估计 P(|X−10|&lt;4)：取ε=4，P≥1−4/4²=1−1/4=3/4=0.75。而 P(|X−10|≥4)≤4/16=0.25。</p></details>
+<details open><summary>例5-2　样本均值形式（常见）</summary><p>X₁,…,Xₙ独立同分布，E(X)=μ，D(X)=σ²。则 E(X̄)=μ，D(X̄)=σ²/n。P(|X̄−μ|&lt;ε)≥1−σ²/(nε²)。</p></details>
+</section>
+
+<section id="ch6"><div class="chapter-head"><h2>第6章　抽样分布</h2><em>约9分</em></div>
+<div class="goal">理解统计量概念；掌握三大抽样分布定义；会求样本均值的分布。</div>
+<h3>6.1 统计量：样本的函数，不能含未知参数</h3>
+<p>常见统计量：X̄、S²、(n−1)S²/σ²（σ²若已知则是统计量）、ΣXᵢ、max Xᵢ、Σ(Xᵢ−X̄)²。若式子里出现未知总体参数θ、μ、σ²等，则不是统计量（如(1/n)Σ(Xᵢ−θ)²当θ未知）。</p>
+<h3>6.2 三大抽样分布：先认定义再套性质</h3>
+<table class="formula-table big"><tr><th>分布</th><th>定义（独立）</th><th>正态样本里的用处</th></tr><tr><td><b>χ²(k)</b></td><td>X₁,…,X<sub>k</sub>独立N(0,1)，Y=ΣXᵢ²~χ²(k)</td><td>Xᵢ~N(μ,σ²)：Σ[(Xᵢ−μ)/σ]²~χ²(n)；<b>(n−1)S²/σ²~χ²(n−1)</b>，且X̄与S²独立</td></tr><tr><td><b>t(k)</b></td><td>T=Z/√(Y/k)，Z~N(0,1)，Y~χ²(k)且独立</td><td><b>T=(X̄−μ)/(S/√n)=√n(X̄−μ)/S~t(n−1)</b>（σ未知）</td></tr><tr><td><b>F(m,n)</b></td><td>F=(U/m)/(V/n)，U~χ²(m)，V~χ²(n)独立</td><td>若F~F(m,n)则1/F~F(n,m)；两个独立卡方除以自由度之比</td></tr></table>
+<div class="formula"><b>样本均值：</b>X₁,…,Xₙ独立同N(μ,σ²) ⇒ <b>X̄~N(μ,σ²/n)</b>，从而 Z=(X̄−μ)/(σ/√n)~N(0,1)。若是0-1总体，ΣXᵢ~B(n,p)；大样本可用正态近似样本比例。</div>
+<div class="example"><b>例6-1：</b>X₁,…,X₁₆独立同N(10,4)，则X̄~N(10,4/16)=N(10,0.25)，标准差0.5；P(X̄≤11)=Φ((11−10)/0.5)=Φ(2)。若σ未知改用S，则√n(X̄−μ)/S~t(15)。</div>
+</section>
+
+<section id="exam"><div class="chapter-head"><h2>三、进考场前最后检查</h2></div>
+<div class="two"><div class="checklist"><b>公式默写清单</b><br>□ 三个事件加法公式、差事件<br>□ 条件概率、乘法、全概率、Bayes<br>□ F与f关系、积分归一<br>□ 二项、泊松、均匀、指数、正态公式与E,D<br>□ 边缘/联合/独立判据；Fmax、Fmin<br>□ E线性、D线性组合、Cov、不相关等价<br>□ 切比雪夫上下界<br>□ 三大抽样分布、X̄~N(μ,σ²/n)<br>□ 矩估计、MLE五步、无偏/有效<br>□ μ区间（σ知z、σ未知t）、σ²区间χ²</div><div class="checklist"><b>答题纪律</b><br>① 判断/选择/填空先做，约40分，别在大计算上卡死。<br>② 计算题先写公式再代数字，单位/自由度别漏；区间题写清“哪个分布、哪个分位数、哪个公式”。<br>③ MLE一定写L和lnL，再求导；边界分布不要机械令导数为0。<br>④ 区间题分清σ已知/未知、求μ还是σ²；σ²区间两端开方得σ。<br>⑤ 不会算完也把已知公式、枢轴量、点估计和代入式写出来，争步骤分。<br>⑥ 正态查表注意Φ(−z)=1−Φ(z)，双侧α/2，t/χ²查表给的分位数一定对号。</div></div>
+<div class="final"><b>你现在的局面：</b>前面学过一点，说明选择判断填空的基础还在；真正拉分的是60分计算题。第7章从零学也完全来得及先拿模板分，因为它不靠灵感，靠固定步骤。今晚先把矩估计、MLE、无偏有效、三套区间各做会一道，明天再把第1、3、4、6章公式过手。<br><span>本讲义按你提供的课堂照片整理；例子中未给具体数据的数字为帮助套公式的自编示例，不是老师原题。考试时间、范围最终以教务处和任课老师通知为准。</span></div>
+</section>
+<div class="footer">按老师课堂照片整理 · 北京理工大学出版社《概率论与数理统计》曹金亮等主编 · 配合45题题库使用</div></div></body></html>

@@ -19,6 +19,9 @@ footer{max-width:950px;margin:0 auto;padding:0 30px 35px;color:#728491;font-size
 @media(max-width:900px){.sidebar{position:relative;width:100%;padding:13px 12px 11px;overflow:visible}.brand{padding-bottom:8px}.logo{width:40px;height:40px;border-radius:12px}.brand b{font-size:17px}.progress-card{margin-bottom:7px;padding:9px 11px}.bar{margin:5px 0 7px}.mode-list{flex-direction:row;flex-wrap:wrap;gap:5px}.mode-btn{width:auto;flex:1 1 44%;padding:7px 8px}.side-head{margin:9px 3px 5px}.group-list{flex-direction:row;flex-wrap:wrap;gap:5px}.group-btn{width:auto;border:1px solid rgba(255,255,255,.1);padding:5px 9px;font-size:11.5px}.group-btn .count{padding:0 4px}.group-btn .nm{max-width:120px}.side-actions{display:none}.side-tip{display:none}main{margin-left:0;min-width:0;overflow-x:hidden}.topline{display:none}.hero{margin:9px 12px 12px;padding:18px 18px 17px;border-radius:18px}.hero .kicker{font-size:10px}.hero h1{font-size:24px;margin-bottom:5px}.hero p{font-size:12px;line-height:1.7}.hero-stats{margin-top:9px;gap:5px}.hero-stats span{font-size:10px;padding:2px 8px}.stage{padding:0 10px 25px}.qcard{padding:19px 16px;border-radius:16px}.stem{font-size:17px}.opt{font-size:15px;padding:9px 10px}.navrow{flex-wrap:wrap}.orig{width:100%;margin-left:0;order:9}footer{padding:0 16px 26px}}
 @media(max-width:480px){.hero h1{font-size:22px}.mode-btn{flex:1 1 46%;font-size:12px}.qtop{gap:5px}.opt{gap:8px}.opt .key{width:28px;height:28px}}
 @media print{.sidebar,.topline{display:none}body{background:#fff}main{margin:0}.hero,.stage,footer{max-width:none}.qcard{box-shadow:none;break-inside:avoid}.feedback{display:block!important}.opt{pointer-events:none}}
+
+/* prominent link to the exam-keypoint crash guide */
+.hero .cram-link{margin:11px 0 0!important}.hero .cram-link a{display:inline-block;background:#ffd27c;color:#173248;text-decoration:none;font-weight:800;border-radius:9px;padding:4px 11px;font-size:12.5px;line-height:1.7}
 </style></head><body>
 <aside class="sidebar">
   <div class="brand"><div class="logo">P</div><div><b>概率必练题库</b><small>PROBABILITY · 练题工作台</small></div></div>
@@ -35,7 +38,7 @@ footer{max-width:950px;margin:0 auto;padding:0 30px 35px;color:#728491;font-size
 </aside>
 <main>
   <div class="topline"><span>概率论与数理统计 · 作业题转题库</span><span class="pill green" id="modeNow">顺序练习 · 全部章节</span></div>
-  <header class="hero"><div class="kicker">从 48 张作业截图整理 · 去重合并 · 每题附解析</div><h1>概率 · 必练题库</h1><p>读完题干先自己选，答完立即看解析。做错的题自动收进「错题重练」，答对后移出；「原卷错题」保留你原来做错的那道。</p><div class="hero-stats"><span><b>45</b>道去重题目</span><span><b>34</b>单选 + <b>11</b>判断</span><span><b>7</b>个知识模块</span><span><b>48</b>张截图全部核对</span></div></header>
+  <header class="hero"><div class="kicker">从 48 张作业截图整理 · 去重合并 · 每题附解析</div><h1>概率 · 必练题库</h1><p>读完题干先自己选，答完立即看解析。做错的题自动收进「错题重练」，答对后移出；「原卷错题」保留你原来做错的那道。</p><p class="cram-link"><a href="cram.html">🔥 按老师划的考点：第7章零基础速成＋计算题模板 →</a></p><div class="hero-stats"><span><b>45</b>道去重题目</span><span><b>34</b>单选 + <b>11</b>判断</span><span><b>7</b>个知识模块</span><span><b>48</b>张截图全部核对</span></div></header>
   <section class="stage"><div id="empty" class="empty"></div><div id="questionMount"></div></section>
   <footer><span>原始资料：概率文件夹 · 未修改原文件</span><span class="sep">｜</span><span>题目与答案逐张核对；3 组重复截图已合并</span><span class="sep">｜</span><span>共 45 道独立题</span></footer>
 </main>
