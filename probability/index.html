@@ -122,8 +122,6 @@ footer{max-width:950px;margin:0 auto;padding:0 30px 35px;color:#728491;font-size
     state.pos = Math.max(0, Math.min(state.pos, state.queue.length - 1));
     const q = state.queue[state.pos], rec = records[q.id], answered = !!rec, chosen = rec && rec.chosen;
     const g = groups[q.group];
-    let orig = "";
-    if (q.mine) orig = q.mine !== q.answer ? `<span class="orig bad">原测验：错选 ${esc(q.mine)}，正确 ${esc(q.answer)}</span>` : `<span class="orig">原测验答对 · ${esc(q.answer)}</span>`;
     let opts = "";
     for (const [k, text] of Object.entries(q.options)) {
       let cls = "opt";
@@ -145,7 +143,7 @@ footer{max-width:950px;margin:0 auto;padding:0 30px 35px;color:#728491;font-size
       const ok = rec.correct;
       fb = `<div class="feedback show"><div class="fb-head ${ok ? "good" : "bad"}"><span class="big">${ok ? "✓" : "✕"}</span>${ok ? "回答正确" : "选错了，看清易错点"}<span class="fb-answer">正确答案 ${esc(q.answer)}${ok ? "" : " · 你选了 " + esc(chosen)}</span></div><div class="fb-body"><h4>解析 · ${esc(q.topic)}</h4><p>${q.explain}</p></div></div>`;
     }
-    mount.innerHTML = `<article class="qcard" id="qcard"><div class="qtop"><span class="qnum">Q${String(q.id).padStart(2,"0")}</span><span class="qtype">${esc(q.type)}题</span><span class="gtag" style="background:${g.color}">${esc(g.name)}</span>${orig}</div><div class="qtitle">${esc(q.topic)}</div><div class="stem">${q.stem}</div><div class="opts" id="opts">${opts}</div>${fb}<div class="navrow"><button type="button" class="navbtn" id="prevBtn" ${state.pos === 0 ? "disabled" : ""}>← 上一题</button><span><span class="counter" id="counter"></span> ${answered ? '<button type="button" class="redo" id="redoBtn">重做本题</button>' : ""}</span><button type="button" class="navbtn" id="nextBtn" ${state.pos === state.queue.length - 1 ? "disabled" : ""}>下一题 →</button></div></article>`;
+    mount.innerHTML = `<article class="qcard" id="qcard"><div class="qtop"><span class="qnum">Q${String(q.id).padStart(2,"0")}</span><span class="qtype">${esc(q.type)}题</span><span class="gtag" style="background:${g.color}">${esc(g.name)}</span></div><div class="qtitle">${esc(q.topic)}</div><div class="stem">${q.stem}</div><div class="opts" id="opts">${opts}</div>${fb}<div class="navrow"><button type="button" class="navbtn" id="prevBtn" ${state.pos === 0 ? "disabled" : ""}>← 上一题</button><span><span class="counter" id="counter"></span> ${answered ? '<button type="button" class="redo" id="redoBtn">重做本题</button>' : ""}</span><button type="button" class="navbtn" id="nextBtn" ${state.pos === state.queue.length - 1 ? "disabled" : ""}>下一题 →</button></div></article>`;
     $("#counter").textContent = `${state.pos + 1} / ${state.queue.length}`;
     if (!answered) {
       mount.querySelectorAll(".opt").forEach(btn => btn.addEventListener("click", () => choose(q.id, btn.dataset.key)));
